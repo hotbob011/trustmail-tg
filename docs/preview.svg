@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540" fill="none">
+  <rect width="960" height="540" rx="16" fill="#0F172A"/>
+  <rect x="24" y="20" width="912" height="500" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1"/>
+
+  <!-- Top Telegram Desktop Header -->
+  <rect x="24" y="20" width="912" height="58" rx="12" fill="#FFFFFF"/>
+  <rect x="24" y="66" width="912" height="12" fill="#FFFFFF"/>
+  <line x1="24" y1="78" x2="936" y2="78" stroke="#E2E8F0" stroke-width="1"/>
+
+  <circle cx="64" cy="49" r="18" fill="#0284C7"/>
+  <text x="64" y="54" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">TM</text>
+  <text x="94" y="45" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#0F172A">TrustMail-TG · @your_ops_bot</text>
+  <text x="94" y="63" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#64748B">Multi-Domain Gmail Reply + Telegram Hook</text>
+
+  <rect x="752" y="34" width="162" height="28" rx="6" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1"/>
+  <circle cx="768" cy="48" r="4" fill="#10B981"/>
+  <text x="780" y="52" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#065F46">Worker 200 OK · Ready</text>
+
+  <!-- Chat Background -->
+  <rect x="25" y="79" width="910" height="440" rx="0" fill="#EFF6FF"/>
+
+  <!-- Notification Bubble -->
+  <rect x="52" y="98" width="600" height="292" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+
+  <text x="72" y="128" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="15" font-weight="700" fill="#0F172A">📩【MockAddress】新邮件</text>
+  <text x="72" y="154" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#334155">发件人：Alex Chen &lt;alex@example.com&gt;</text>
+  <text x="72" y="176" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#334155">主题：Satellite map verification question</text>
+  <text x="72" y="198" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#334155">语言：非中文（译为中文） · 发件身份：support@mockaddress.com</text>
+  <text x="72" y="220" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#334155">附件：无</text>
+
+  <line x1="72" y1="234" x2="632" y2="234" stroke="#F1F5F9" stroke-width="1"/>
+
+  <text x="72" y="256" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="700" fill="#0F172A">【中文译文】</text>
+  <text x="72" y="278" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#1E293B">您好，我在 MockAddress.com 生成新加坡测试地址并打开卫星地图验证，</text>
+  <text x="72" y="299" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" fill="#1E293B">想确认一下是否支持批量导出日本地区坐标？感谢回复！</text>
+
+  <text x="72" y="334" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600" fill="#0284C7">#CASE:a1b2c3d4e5f6</text>
+  <text x="72" y="366" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="12" fill="#059669">📌 状态：⏳ 待处理（Gmail 保留未读 · 回复将显示为 support@mockaddress.com）</text>
+  <text x="598" y="378" font-family="system-ui, sans-serif" font-size="11" fill="#94A3B8">14:22</text>
+
+  <!-- Inline Keyboard Buttons -->
+  <rect x="52" y="398" width="296" height="36" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="200" y="421" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="600" fill="#0F172A">✉️ 回复邮件</text>
+
+  <rect x="356" y="398" width="296" height="36" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="504" y="421" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="600" fill="#0F172A">🔎 查询状态</text>
+
+  <rect x="52" y="440" width="600" height="36" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="352" y="463" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="600" fill="#0F172A">💬 一键发模板（邀请来 TG）</text>
+
+  <rect x="52" y="482" width="296" height="34" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="200" y="504" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="600" fill="#DC2626">🗑️ 标为垃圾</text>
+
+  <rect x="356" y="482" width="296" height="34" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1"/>
+  <text x="504" y="504" text-anchor="middle" font-family="system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13" font-weight="600" fill="#475569">📁 归档</text>
+
+  <!-- Right Side Architecture Mini Summary Card -->
+  <rect x="676" y="98" width="238" height="418" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="696" y="128" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif" font-size="13.5" font-weight="700" fill="#0F172A">TrustMail-TG 核心闭环</text>
+  <line x1="696" y1="140" x2="894" y2="140" stroke="#F1F5F9" stroke-width="1"/>
+
+  <text x="696" y="168" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif" font-size="12" font-weight="700" fill="#0284C7">1. 域名收件 (Cloudflare)</text>
+  <text x="696" y="186" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif" font-size="11.5" fill="#475569">support@domain → 主 Gmail</text>
+
+  <text x="696" y="220" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif" font-size="12" font-weight="700" fill="#0284C7">2. 域名发信 (SMTP2GO)</text>
+  <text x="696" y="238" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif" font-size="11.5" fill="#475569">告别 @gmail.com，重建信任</text>
+
+  <text x="696" y="272" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif" font-size="12" font-weight="700" fill="#0284C7">3. 自动钩子 (GAS + Worker)</text>
+  <text x="696" y="290" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif" font-size="11.5" fill="#475569">定时巡检推卡 · 10ms 响应 200</text>
+
+  <text x="696" y="324" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif" font-size="12" font-weight="700" fill="#0284C7">4. TG 闭环操作</text>
+  <text x="696" y="342" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif" font-size="11.5" fill="#475569">双语互译 · 一键模板 · 拉黑</text>
+
+  <rect x="696" y="372" width="198" height="122" rx="8" fill="#F8FAFC" stroke="#E2E8F0" stroke-width="1"/>
+  <text x="710" y="396" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif" font-size="11.5" font-weight="700" fill="#0F172A">✅ $0 月租全自托管</text>
+  <text x="710" y="418" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#475569">• 对外只展示你的域名邮箱</text>
+  <text x="710" y="438" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#475569">• 先邀 TG 后回信不误发自己</text>
+  <text x="710" y="458" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#475569">• 发信锁 + 14 天工单状态机</text>
+  <text x="710" y="478" font-family="system-ui, -apple-system, 'PingFang SC', sans-serif" font-size="11" fill="#475569">• 实战案例：MockAddress.com</text>
+</svg>
