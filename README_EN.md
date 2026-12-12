@@ -127,30 +127,7 @@ To help you evaluate fit:
 
 ---
 
-## Table of Contents
 
-- [Why TrustMail-TG? (Core Pain-Point Comparison)](#why-trustmail-tg-core-pain-point-comparison)
-- [🌟 Author's Live Case](#-authors-live-case)
-- [Advantages (Pros)](#advantages-pros)
-- [Limitations & Trade-Offs (Cons)](#limitations--trade-offs-cons)
-- [Architecture](#architecture)
-- [Prerequisites](#prerequisites)
-- [Phase 1: Free Custom-Domain Email Receive & Reply in Gmail (Standalone)](#phase-1-free-custom-domain-email-receive--reply-in-gmail-standalone)
-  - [Step 1: Cloudflare Email Routing (Inbound)](#step-1-cloudflare-email-routing-inbound)
-  - [Step 2: SMTP2GO Domain Verification (Outbound)](#step-2-smtp2go-domain-verification-outbound)
-  - [Step 3: Gmail Send-As Aliases & Label Filters](#step-3-gmail-send-as-aliases--label-filters)
-- [Phase 2: Hook Up Telegram Support Automation](#phase-2-hook-up-telegram-support-automation)
-  - [Step 4: Create Telegram Bot & Get Chat ID](#step-4-create-telegram-bot--get-chat-id)
-  - [Step 5: Deploy Google Apps Script (GAS)](#step-5-deploy-google-apps-script-gas)
-  - [Step 6: Deploy Cloudflare Worker Relay (Eliminate 302 Stalls)](#step-6-deploy-cloudflare-worker-relay-eliminate-302-stalls)
-  - [Step 7: Configure Proxy URL & Start Scheduled Polling](#step-7-configure-proxy-url--start-scheduled-polling)
-- [Customizing Templates & Invite Wording](#customizing-templates--invite-wording)
-- [Operator Controls](#operator-controls)
-- [Troubleshooting](#troubleshooting)
-- [Pre-Publish Privacy Checklist](#pre-publish-privacy-checklist)
-- [License](#license)
-
----
 
 ## Architecture
 
