@@ -319,16 +319,7 @@ Edit `CUSTOMER_TG_URL`, `INVITE_ZH`, and `INVITE_EN` in `gas/Code.gs`, keep `+ C
 
 ---
 
-## Pre-Publish Privacy Checklist
 
-Before pushing to GitHub, ensure none of your private values remain:
-- [ ] Personal domains/brands in `SITE_CONFIG` (keep only public examples you wish to show)
-- [ ] `OWN_SENDERS` personal Gmail address
-- [ ] `OPS_BOT_USERNAME` and `CUSTOMER_BOT_USERNAME`
-- [ ] GAS `/exec` deployment ID in `worker/worker.js`
-- [ ] `BOT_TOKEN`, `CHAT_ID`, `WEBHOOK_SECRET`, or SMTP passwords
-
----
 
 ## License
 
