@@ -14,6 +14,7 @@
 </p>
 
 > **Cloudflare 部署了域名邮箱转发到 Gmail，回复时却只能显示个人 `@gmail.com`？**  
+> 客户明明是发信给你的官网邮箱（如 `support@yourdomain.com`），你却用私人 Gmail 回信，客户不仅不知道你是谁，还会觉得极不专业、怀疑遇到骗子，**白白错失信任与客户**！
 > 不花一分钱，利用 **Cloudflare Email Routing + SMTP2GO + 1 个免费 Gmail**，真正实现在 Gmail 里统一**接收并直接用你的域名邮箱（如 `support@yourdomain.com`）回信**；再挂上 **Google Apps Script + Cloudflare Worker + Telegram** 钩子，自动定时巡检各域名新邮件，直接在 TG 里**一键发模板、中英双向翻译回复、拉黑（标垃圾）与归档**。
 
 
