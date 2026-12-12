@@ -15,6 +15,9 @@
 
 ## 项目简介
 
+![TrustMail-TG Preview](docs/preview.svg)
+
+
 > **使用 Cloudflare Email Routing 将域名邮箱转发到 Gmail 后，能正常收信，却无法直接使用原域名邮箱回复客户？**
 >
 > 想象一下：客户通过官网的 `support@yourdomain.com` 联系你，收到回复时，发件人却显示为一个陌生的 `zhangsan123@gmail.com`。
@@ -62,7 +65,6 @@
 
 
 
-![TrustMail-TG Preview](docs/preview.svg)
 
 ---
 
