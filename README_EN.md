@@ -13,8 +13,56 @@
   <img src="https://img.shields.io/badge/Privacy-100%25%20Self--Hosted-16A34A.svg" alt="Privacy: 100% Self-Hosted" />
 </p>
 
-**Stop exposing your personal `@gmail.com` when replying to customers!**  
-For **$0/month**, combine **Cloudflare Email Routing + SMTP2GO + 1 free Gmail account** to both **receive and reply directly as your custom domain addresses** (e.g., `support@yourdomain.com`). Then hook up **Google Apps Script + Cloudflare Worker + Telegram** to automatically scan incoming domain mail on a schedule, **send one-click templates, auto-translate & reply in Telegram, block/mark spam, and archive tickets**.
+## Project Overview
+
+> **Forwarded your custom domain emails to Gmail using Cloudflare Email Routing—able to receive emails, yet unable to reply from your own domain address?**
+>
+> Imagine this: A customer reaches out to your official `support@yourdomain.com`, only to receive a reply from an unfamiliar personal address like `john.doe123@gmail.com`.
+>
+> Not only does this confuse your customers, it also undermines your brand credibility and makes them question the authenticity of your emails.
+>
+> **This project solves the exact challenge of unified custom-domain email handling and mobile customer support.**
+>
+> By combining **Cloudflare Email Routing, SMTP2GO, Gmail, Google Apps Script, Cloudflare Workers, and Telegram**, you can build a completely free multi-domain email hub and Telegram support desk.
+
+### Core Features
+
+#### 1. Unified Multi-Domain Email Routing & Sending
+
+Manage multiple custom domain inboxes seamlessly using Cloudflare Email Routing + SMTP2GO + Gmail.
+
+- **Centralized Inbox:** Forward custom domain emails from multiple websites into a single Gmail account—no more juggling separate logins.
+- **Reply with Official Identity:** Select the corresponding domain alias (e.g., `support@yourdomain.com`) directly in Gmail so customers always see your official business address.
+- **Multi-Domain Management:** Operate support emails across multiple websites within one unified setup, cutting down on repetitive configuration and maintenance.
+
+#### 2. Telegram Mobile Support Desk
+
+Extend your inbox management to your phone by integrating Telegram via Google Apps Script + Cloudflare Workers.
+
+- **Automated Email Polling:** Periodically scans all domain inboxes for new messages and pushes notifications straight to Telegram—no need to keep Gmail open.
+- **One-Tap Template Replies:** Send pre-configured responses (such as pricing sheets, business introductions, or onboarding links) with a single tap in Telegram.
+- **Two-Way Auto-Translation:** Built-in language detection translates incoming foreign-language emails into your working language (default: Chinese) and automatically switches reply languages to match the sender.
+- **Customizable Languages:** Easily configure your working language and target reply language via top-level variables to fit any multilingual workflow.
+- **Quick Inbox Cleanup:** Mark messages as spam or archive resolved threads directly from Telegram with one tap.
+
+#### 3. Email Status Tracking & Delivery Receipts
+
+Beyond receiving messages, ensure every customer inquiry is properly tracked and answered.
+
+- **Duplicate Prevention:** Already-notified emails are tracked so they never flood your Telegram chat twice.
+- **Unread Status Preservation:** Emails left unhandled in Telegram remain marked as unread in Gmail for easy follow-up later.
+- **Reply Status Lookup:** Check in real time whether an email thread has already been answered right from a Telegram button.
+- **Clear Delivery Feedback:** Every outgoing reply or template triggers an explicit success or failure confirmation in Telegram, ensuring no customer falls through the cracks.
+
+### Project Goal
+
+**One Gmail to manage all your domain inboxes; one Telegram bot to handle daily customer support.**
+
+Build an all-in-one, lightweight support desk featuring custom-domain sending, quick templates, auto-translation, and status tracking—without paying for dedicated business email hosting or constantly switching accounts.
+
+
+
+这个翻译和你的翻译，哪个好。
 
 ![TrustMail-TG Preview](docs/preview.svg)
 
