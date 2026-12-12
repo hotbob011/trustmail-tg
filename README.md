@@ -491,16 +491,6 @@ const INVITE_EN =
 4. **运行脚本提示正则表达式语法报错？**
    - 确认 `appsscript.json` 中已启用 `"runtimeVersion": "V8"`。
 
----
-
-## 开源前隐私自查清单
-
-在 `git push` 到 GitHub 公开仓库前，请确认代码与文档中均已替换或清除你自己的私人信息：
-- [ ] `SITE_CONFIG` 中的个人域名、客服邮箱与品牌名（仅保留需要公开展示的示例）
-- [ ] `OWN_SENDERS` 中的个人主 Gmail 地址
-- [ ] `OPS_BOT_USERNAME` 与 `CUSTOMER_BOT_USERNAME` 中的真实机器人用户名
-- [ ] `worker/worker.js` 或提交历史中的 GAS `/exec` 部署 ID
-- [ ] 任何 `BOT_TOKEN`、`CHAT_ID`、`WEBHOOK_SECRET` 与 SMTP2GO 密码
 
 ---
 
