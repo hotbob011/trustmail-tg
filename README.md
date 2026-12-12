@@ -43,7 +43,10 @@
 
 本项目最初正是为了解决作者自己独立站的海外客服痛点而开发，目前已在生产环境长期稳定运行：
 
-* **[MockAddress.com](https://mockaddress.com)** —— **在线免费生成全球最真实的地址工具**，支持生成 **美国、中国香港、日本、英国、新加坡、中国台湾、加拿大、澳大利亚** 等多个国家与地区的完整身份及地址信息，并独家支持 **在线卫星地图与街景照片实时验证**（其官方客服邮箱 `support@mockaddress.com` 已全面接入本系统自动化管理）。
+* **[MockAddress.com](https://mockaddress.com)**：在线免费生成全球最真实的地址工具，支持生成美国、中国香港、日本、英国、新加坡、中国台湾、加拿大、澳大利亚等多个国家与地区的真实地址信息，并支持在线卫星地图与街景照片实时验证（其官方客服邮箱 `support@mockaddress.com` 已全面接入本系统自动化管理）。
+
+<img width="1397" height="913" alt="MockAddress.com 在线免费生成全球真实地址与卫星地图验证界面" src="https://github.com/user-attachments/assets/8e0de714-c3d6-4e12-b17f-a4c551924179" />
+
 
 ---
 
