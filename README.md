@@ -13,9 +13,14 @@
   <img src="https://img.shields.io/badge/Privacy-100%25%20Self--Hosted-16A34A.svg" alt="Privacy: 100% Self-Hosted" />
 </p>
 
-> **Cloudflare 部署了域名邮箱转发到 Gmail，回复时却只能显示个人 `@gmail.com`？**  
-> 客户明明是发信给你的官网邮箱（如 `support@yourdomain.com`），你却用私人 Gmail 回信，客户不仅不知道你是谁，还会觉得极不专业、怀疑遇到骗子，**白白错失信任与客户**！
-> 不花一分钱，利用 **Cloudflare Email Routing + SMTP2GO + 1 个免费 Gmail**，真正实现在 Gmail 里统一**接收并直接用你的域名邮箱（如 `support@yourdomain.com`）回信**；再挂上 **Google Apps Script + Cloudflare Worker + Telegram** 钩子，自动定时巡检各域名新邮件，直接在 TG 里**一键发模板、中英双向翻译回复、拉黑（标垃圾）与归档**。
+> **用 Cloudflare 把网站域名邮箱转发到 Gmail，收到客户询单后，回复却只能显示个人 `@gmail.com`？**  
+> **想象一下这个尴尬场景：** 客户明明是给你的官网客服邮箱（如 `support@yourdomain.com`）发去咨询，满心期待官方解答；结果打开回信一看，发件人却变成了一个陌生的 `zhangsan123@gmail.com` 个人邮箱。客户不仅一头雾水“这人是谁？是不是发错人了？”，更会瞬间觉得网站极不专业、甚至怀疑遇到了钓鱼诈骗，**白白错失客户的信任与订单**！
+
+**本项目正是为了彻底解决这个痛点：** 不花一分钱，打通「**多域名真发信 + Telegram 自动客服台**」完整闭环：
+
+* **真·域名邮箱收发（重塑信任）**：利用 **Cloudflare Email Routing + SMTP2GO + 1 个免费 Gmail**，实现在一个邮箱里统一接收，并直接以你的官方域名邮箱（如 `support@yourdomain.com`）回信。
+* **Telegram 自动化客服钩子**：挂载 **Google Apps Script + Cloudflare Worker + Telegram**，定时自动巡检各域名新邮件，直接在 TG 里**一键发模板、中英双向翻译回复、拉黑（标垃圾）与归档**。
+
 
 
 
