@@ -15,6 +15,9 @@
 
 ## Project Overview
 
+![TrustMail-TG Preview](docs/preview.svg)
+
+
 > **Forwarded your custom domain emails to Gmail using Cloudflare Email Routing—able to receive emails, yet unable to reply from your own domain address?**
 >
 > Imagine this: A customer reaches out to your official `support@yourdomain.com`, only to receive a reply from an unfamiliar personal address like `john.doe123@gmail.com`.
@@ -62,9 +65,7 @@ Build an all-in-one, lightweight support desk featuring custom-domain sending, q
 
 
 
-这个翻译和你的翻译，哪个好。
 
-![TrustMail-TG Preview](docs/preview.svg)
 
 ---
 
